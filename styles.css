@@ -1,0 +1,45 @@
+#sectiune1 {
+    background-color: red;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+}
+
+#sectiune2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#td1 {
+    background-color: blue;
+}
+
+#td2 {
+    background-color: yellow;
+}
+
+#sectiune5 {
+    background-color: red;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#sectiune4 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#sectiune3 {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: red;
+}
+
+#pozareteapersonala {
+    width: 100px;
+    height: 200px;
+}
+
+h2{
+    color: green
+}
+
+img{
+    border-radius: 20px;
+    opacity: 0.9;
+}
